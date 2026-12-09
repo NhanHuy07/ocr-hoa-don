@@ -1,0 +1,9 @@
+/.venv/
+/tessdata/
+/anh-hoa-don/
+__pycache__/
+*.py[cod]
+.env
+*.pdf
+/labels.csv
+/results_*.csv
